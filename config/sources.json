@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "id": "fty",
+      "name": "饭太硬",
+      "urls": [
+        "https://qist.wyfc.qzz.io/fty.json"
+      ]
+    },
+    {
+      "id": "wex",
+      "name": "王二小",
+      "urls": [
+        "https://9280.kstore.vip/newwex.json",
+        "https://d.kstore.dev/download/9280/wex.json"
+      ]
+    },
+    {
+      "id": "liucn",
+      "name": "老刘备",
+      "urls": [
+        "https://raw.liucn.cc/box/m.json"
+      ]
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "urls": [
+        "https://szyyds.cn/tv/x.json"
+      ]
+    },
+    {
+      "id": "xhz",
+      "name": "小盒子",
+      "urls": [
+        "http://xhztv.top/xhz"
+      ]
+    },
+    {
+      "id": "xhz4k",
+      "name": "4K小盒子",
+      "urls": [
+        "http://xhztv.top/4k.json"
+      ]
+    }
+  ]
+}
