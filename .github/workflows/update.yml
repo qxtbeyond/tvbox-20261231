@@ -1,0 +1,48 @@
+name: Update TVBox configs
+
+on:
+  schedule:
+    # 北京时间 05:30 和 17:30 各跑一次（Actions 的 cron 按 UTC 算）
+    - cron: "30 21 * * *"
+    - cron: "30 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config/sources.json"
+      - "scripts/update.py"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-tvbox-config
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and aggregate sources
+        run: python scripts/update.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output README.md
+          if git diff --cached --quiet; then
+            echo "没有变化，不提交"
+          else
+            git commit -m "chore: 自动更新源 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+            git push
+          fi
