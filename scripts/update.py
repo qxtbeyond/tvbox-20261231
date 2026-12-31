@@ -33,6 +33,9 @@ UA = "okhttp/3.15"
 TIMEOUT = 20
 RETRIES = 2
 TZ = timezone(timedelta(hours=8))  # 北京时间
+# 线上仓库 raw 地址：kind=live 的直播列表源清洗后会另存到 output/lives/<id>.txt，
+# 订阅里的直播地址就指向这里。
+RAW_BASE = "https://raw.githubusercontent.com/qxtbeyond/tvbox-20261231/main"
 
 MULTI_KEYS = ("urls",)
 
@@ -129,7 +132,7 @@ def parse_config(raw: str) -> dict:
 
 
 def validate(cfg: dict) -> tuple[str, list]:
-    """返回 (kind, sites)。kind: single / multi"""
+    """返回 (kind, sites)。kind: single / multi / lives-only"""
     sites = cfg.get("sites")
     if isinstance(sites, list) and sites:
         good = [s for s in sites if isinstance(s, dict) and s.get("key") and s.get("name")]
@@ -139,6 +142,9 @@ def validate(cfg: dict) -> tuple[str, list]:
     urls = cfg.get("urls")
     if isinstance(urls, list) and urls:
         return "multi", []
+    lives = cfg.get("lives")
+    if isinstance(lives, list) and lives:
+        return "live", []
     raise ValueError("既没有非空 sites，也没有非空 urls")
 
 
@@ -167,6 +173,31 @@ def resolve_ref(value: str, base_url: str) -> str:
     return v
 
 
+def resolve_ext(obj, base_url: str):
+    """递归改写 ext 里嵌套的相对路径（如 ./lib/token.json、./json/bili.json）。"""
+    if isinstance(obj, dict):
+        return {k: resolve_ext(v, base_url) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [resolve_ext(v, base_url) for v in obj]
+    if isinstance(obj, str) and obj.strip().startswith(("./", "../")):
+        return resolve_ref(obj, base_url)
+    return obj
+
+
+def is_valid_live(name: str, url: str) -> bool:
+    """直播线路清洗：剔除空地址、本地代理/本地文件、成人内容。"""
+    low = url.lower()
+    if "://" not in low:
+        # 形如 "yqk" 的专用协议标记（type=3 一起看）保留，其余无协议的丢弃
+        return low in ("yqk",)
+    if low.startswith(("file:", "content:")) or "127.0.0.1" in low or "localhost" in low:
+        return False
+    text = f"{name} {low}"
+    if "adult" in text or "livex" in text or "🔞" in name or name.strip().upper() == "AV":
+        return False
+    return True
+
+
 def aggregate(items: list[dict]) -> dict:
     """items: [{id, name, url, cfg}] 按顺序聚合为单仓配置。"""
     sites: list[dict] = []
@@ -174,7 +205,7 @@ def aggregate(items: list[dict]) -> dict:
     parses: list[dict] = []
     seen_parses: set[tuple] = set()
     lives: list[dict] = []
-    seen_lives: set[tuple] = set()
+    seen_lives: set[str] = set()
     globals_: dict = {}
 
     for it in items:
@@ -201,6 +232,8 @@ def aggregate(items: list[dict]) -> dict:
             ext = site.get("ext")
             if isinstance(ext, str) and ext.strip().startswith(("./", "../")):
                 site["ext"] = resolve_ref(ext, base)
+            elif isinstance(ext, (dict, list)):
+                site["ext"] = resolve_ext(ext, base)
             api = site.get("api")
             if isinstance(api, str) and api.strip().startswith(("./", "../")):
                 site["api"] = resolve_ref(api, base)
@@ -219,13 +252,20 @@ def aggregate(items: list[dict]) -> dict:
         for lv in cfg.get("lives") or []:
             if not isinstance(lv, dict):
                 continue
-            if isinstance(lv.get("url"), str) and lv["url"].strip().startswith(("./", "../")):
-                lv = dict(lv)
-                lv["url"] = resolve_ref(lv["url"], base)
-            sig = (str(lv.get("name")), str(lv.get("url")))
-            if sig in seen_lives:
+            name = str(lv.get("name") or "").strip()
+            url = str(lv.get("url") or "").strip()
+            if not name or not url:
                 continue
-            seen_lives.add(sig)
+            if isinstance(lv.get("url"), str) and url.startswith(("./", "../")):
+                lv = dict(lv)
+                lv["url"] = url = resolve_ref(url, base)
+            if not is_valid_live(name, url):
+                continue
+            # 按播放列表地址去重（同名不同地址的保留）
+            key = url.rstrip("/").lower()
+            if key in seen_lives:
+                continue
+            seen_lives.add(key)
             lives.append(lv)
 
         for k in ("wallpaper", "logo", "notice", "rules", "hosts"):
