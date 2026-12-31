@@ -19,18 +19,63 @@ TVBox / 影视仓 / OK影视用的自动更新配置仓库：每天定时抓取 
 
 <!-- STATUS:START -->
 
-最近运行：2026-12-31 20:38:21（北京时间）
+最近运行：2026-12-31 21:51:22（北京时间）
 
 | 源 | 状态 | 站点数 | 本次抓取 | 说明 |
 |---|---|---|---|---|
-| 饭太硬 | ✅ 成功 | 49 | 2026-12-31 20:38:17 | https://qist.wyfc.qzz.io/fty.json |
-| 王二小 | ✅ 成功 | 99 | 2026-12-31 20:38:17 | https://9280.kstore.vip/newwex.json |
-| 老刘备 | ✅ 成功 | 234 | 2026-12-31 20:38:17 | https://raw.liucn.cc/box/m.json |
-| 小马 | ✅ 成功 | 62 | 2026-12-31 20:38:21 | https://szyyds.cn/tv/x.json |
-| 小盒子 | ✅ 成功 | 123 | 2026-12-31 20:38:21 | http://xhztv.top/xhz |
-| 4K小盒子 | ✅ 成功 | 53 | 2026-12-31 20:38:21 | http://xhztv.top/4k.json |
+| 饭太硬 | ✅ 成功 | 49 | 2026-12-31 21:51:11 | https://qist.wyfc.qzz.io/fty.json |
+| 王二小 | ✅ 成功 | 99 | 2026-12-31 21:51:11 | https://9280.kstore.vip/newwex.json |
+| 老刘备 | ✅ 成功 | 234 | 2026-12-31 21:51:11 | https://raw.liucn.cc/box/m.json |
+| 小马 | ✅ 成功 | 62 | 2026-12-31 21:51:12 | https://szyyds.cn/tv/x.json |
+| 小盒子 | ✅ 成功 | 123 | 2026-12-31 21:51:12 | http://xhztv.top/xhz |
+| 4K小盒子 | ✅ 成功 | 53 | 2026-12-31 21:51:13 | http://xhztv.top/4k.json |
+| QSTV-自用电视 | ✅ 成功 | 159 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/dianshi.json |
+| QSTV-家庭电视 | ✅ 成功 | 158 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/jsm.json |
+| QSTV-JS源 | ✅ 成功 | 222 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/js.json |
+| QSTV-0821 | ✅ 成功 | 77 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/0821.json |
+| QSTV-0825 | ✅ 成功 | 135 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/0825.json |
+| QSTV-0826 | ✅ 成功 | 54 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/0826.json |
+| QSTV-0827 | ✅ 成功 | 32 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/0827.json |
+| QSTV-367 | ✅ 成功 | 106 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/367.json |
+| QSTV-香雅情 | ✅ 成功 | 49 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/XYQ.json |
+| QSTV-9918 | ✅ 成功 | 74 | 2026-12-31 21:51:13 | https://qist.wyfc.qzz.io/9918.json |
+| QSTV-99188 | ✅ 成功 | 74 | 2026-12-31 21:51:14 | https://qist.wyfc.qzz.io/99188.json |
+| tvbox-live | ✅ 成功 | 11 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/115937252/tvbox-live/main/tvbox-live.json |
+| JX聚合 | ✅ 成功 | 133 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/artistnian-droid/jx/main/JX.json |
+| CLUN-自用 | ✅ 成功 | 110 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/cluntop/tvbox/main/box.json |
+| CLUN-张佬 | ✅ 成功 | 30 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json |
+| CLUN-fun | ✅ 成功 | 87 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json |
+| CLUN-PG | ✅ 成功 | 79 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json |
+| CLUN-wv | ✅ 成功 | 15 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json |
+| citfhw-api | ✅ 成功 | 37 | 2026-12-31 21:51:14 | https://raw.githubusercontent.com/citfhw/tvbox/main/api.json |
+| citfhw-csm | ✅ 成功 | 6 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/citfhw/tvbox/main/csm.json |
+| 星港FreeTV | ✅ 成功 | 6 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/xinggang-tvb |
+| TVBox.org官方 | ✅ 成功 | 160 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/tvboxorg.j |
+| 高天流云JS | ✅ 成功 | 297 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/gao_js.jso |
+| 香雅情 | ✅ 成功 | 48 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/xyq/XYQTVB |
+| C88 | ✅ 成功 | 91 | 2026-12-31 21:51:15 | https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/c88_box.js |
+| 嗷呜 | ✅ 成功 | 88 | 2026-12-31 21:51:16 | https://9763.kstore.vip/aowu.json |
+| Easy | ✅ 成功 | 124 | 2026-12-31 21:51:16 | https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg |
+| 小何 | ✅ 成功 | 72 | 2026-12-31 21:51:17 | https://jihulab.com/z-blog/xh2/-/raw/main/t.json |
+| QIST潇洒 | ✅ 成功 | 111 | 2026-12-31 21:51:17 | https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json |
+| 东篱 | ✅ 成功 | 93 | 2026-12-31 21:51:17 | https://raw.githubusercontent.com/chitue/dongliTV/main/api.json |
+| 无名 | ✅ 成功 | 100 | 2026-12-31 21:51:17 | https://6800.kstore.vip/fish.json |
+| noimank | ✅ 成功 | 64 | 2026-12-31 21:51:17 | https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json |
+| 肥猫 | ✅ 成功 | 43 | 2026-12-31 21:51:17 | https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json |
+| dxawi | ✅ 成功 | 48 | 2026-12-31 21:51:17 | https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json |
+| tvbox-harvest | ✅ 成功 | 13 | 2026-12-31 21:51:18 | https://raw.githubusercontent.com/evenbsies/tvbox-harvest/main/data/tvbox/index. |
+| 菜妮丝 | ✅ 成功 | 37 | 2026-12-31 21:51:18 | https://tv.xn--yhqu5zs87a.top |
+| 动漫城 | ✅ 成功 | 27 | 2026-12-31 21:51:18 | https://www.yingm.cc/dm/dm.json |
+| 刺刺音乐 | ✅ 成功 | 20 | 2026-12-31 21:51:20 | https://d.kstore.dev/download/4684/hgrc.json |
+| 环宇轩 | ✅ 成功 | 44 | 2026-12-31 21:51:20 | https://raw.githubusercontent.com/xnftv/xnf/main/hyxuan.json |
+| 天微 | ✅ 成功 | 97 | 2026-12-31 21:51:21 | https://play.iptv365.org/%E5%A4%A9%E5%BE%AE/api.json |
+| 采集 | ✅ 成功 | 19 | 2026-12-31 21:51:21 | http://zhangqun1818.serv00.net/zq/api.json |
+| 夏天微风 | ✅ 成功 | 46 | 2026-12-31 21:51:22 | https://11405.kstore.space/xiaye/qk4k.json |
+| the1323实测源 | ✅ 成功 | 12 | 2026-12-31 21:51:22 | https://the1323.github.io/tvbox/tv.json |
+| ZBTV直播 | ❌ 失败 | 0 | - | ValueError: 既没有非空 sites，也没有非空 urls；且没有旧缓存 |
+| 自建直播源 | ❌ 失败 | 0 | - | ValueError: 既没有非空 sites，也没有非空 urls；且没有旧缓存 |
 
-聚合结果：534 个站点、79 条解析、22 组直播（去重后）。
+聚合结果：2127 个站点、250 条解析、207 组直播（去重后）。
 
 <!-- STATUS:END -->
 
