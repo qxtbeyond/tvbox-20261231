@@ -1,0 +1,39 @@
+{
+ "name": "自建直播源",
+ "lives": [
+  {
+   "name": "央视卫视-精选",
+   "url": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/live_mix_top.txt",
+   "playerType": 1,
+   "timeout": 15000,
+   "epg": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/epg.xml",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "央视卫视-精选(备用gcore)",
+   "url": "https://gcore.jsdelivr.net/gh/dslichen/tvbox-live@main/output/live_mix_top.txt",
+   "playerType": 1,
+   "timeout": 15000,
+   "epg": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/epg.xml",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "高清优先-1080P+",
+   "url": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/live_hd.txt",
+   "playerType": 1,
+   "timeout": 15000,
+   "epg": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/epg.xml",
+   "ua": "okhttp/3.15"
+  },
+  {
+   "name": "全量频道",
+   "url": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/live.txt",
+   "playerType": 1,
+   "timeout": 15000,
+   "epg": "https://fastly.jsdelivr.net/gh/dslichen/tvbox-live@main/output/epg.xml",
+   "ua": "okhttp/3.15"
+  }
+ ],
+ "sites": [],
+ "parses": []
+}
