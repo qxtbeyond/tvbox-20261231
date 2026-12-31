@@ -1,0 +1,82 @@
+{
+ "updated_at": "2026-12-31 20:38:21",
+ "sources": [
+  {
+   "id": "fty",
+   "name": "饭太硬",
+   "status": "ok",
+   "sites": 49,
+   "parses": 0,
+   "lives": 5,
+   "url": "https://qist.wyfc.qzz.io/fty.json",
+   "error": "",
+   "time": "2026-12-31 20:38:17",
+   "kind": "single"
+  },
+  {
+   "id": "wex",
+   "name": "王二小",
+   "status": "ok",
+   "sites": 99,
+   "parses": 4,
+   "lives": 2,
+   "url": "https://9280.kstore.vip/newwex.json",
+   "error": "",
+   "time": "2026-12-31 20:38:17",
+   "kind": "single"
+  },
+  {
+   "id": "liucn",
+   "name": "老刘备",
+   "status": "ok",
+   "sites": 234,
+   "parses": 27,
+   "lives": 3,
+   "url": "https://raw.liucn.cc/box/m.json",
+   "error": "",
+   "time": "2026-12-31 20:38:17",
+   "kind": "single"
+  },
+  {
+   "id": "xiaoma",
+   "name": "小马",
+   "status": "ok",
+   "sites": 62,
+   "parses": 40,
+   "lives": 10,
+   "url": "https://szyyds.cn/tv/x.json",
+   "error": "",
+   "time": "2026-12-31 20:38:21",
+   "kind": "single"
+  },
+  {
+   "id": "xhz",
+   "name": "小盒子",
+   "status": "ok",
+   "sites": 123,
+   "parses": 9,
+   "lives": 1,
+   "url": "http://xhztv.top/xhz",
+   "error": "",
+   "time": "2026-12-31 20:38:21",
+   "kind": "single"
+  },
+  {
+   "id": "xhz4k",
+   "name": "4K小盒子",
+   "status": "ok",
+   "sites": 53,
+   "parses": 17,
+   "lives": 2,
+   "url": "http://xhztv.top/4k.json",
+   "error": "",
+   "time": "2026-12-31 20:38:21",
+   "kind": "single"
+  }
+ ],
+ "aggregate": {
+  "sites": 534,
+  "parses": 79,
+  "lives": 22
+ }
+}
