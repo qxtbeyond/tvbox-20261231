@@ -42,6 +42,333 @@
       "urls": [
         "http://xhztv.top/4k.json"
       ]
+    },
+    {
+      "id": "q_dianshi",
+      "name": "QSTV-自用电视",
+      "urls": [
+        "https://qist.wyfc.qzz.io/dianshi.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json"
+      ]
+    },
+    {
+      "id": "q_jsm",
+      "name": "QSTV-家庭电视",
+      "urls": [
+        "https://qist.wyfc.qzz.io/jsm.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+      ]
+    },
+    {
+      "id": "q_js",
+      "name": "QSTV-JS源",
+      "urls": [
+        "https://qist.wyfc.qzz.io/js.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/js.json"
+      ]
+    },
+    {
+      "id": "q_0821",
+      "name": "QSTV-0821",
+      "urls": [
+        "https://qist.wyfc.qzz.io/0821.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/0821.json"
+      ]
+    },
+    {
+      "id": "q_0825",
+      "name": "QSTV-0825",
+      "urls": [
+        "https://qist.wyfc.qzz.io/0825.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/0825.json"
+      ]
+    },
+    {
+      "id": "q_0826",
+      "name": "QSTV-0826",
+      "urls": [
+        "https://qist.wyfc.qzz.io/0826.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/0826.json"
+      ]
+    },
+    {
+      "id": "q_0827",
+      "name": "QSTV-0827",
+      "urls": [
+        "https://qist.wyfc.qzz.io/0827.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/0827.json"
+      ]
+    },
+    {
+      "id": "q_367",
+      "name": "QSTV-367",
+      "urls": [
+        "https://qist.wyfc.qzz.io/367.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/367.json"
+      ]
+    },
+    {
+      "id": "q_xyq",
+      "name": "QSTV-香雅情",
+      "urls": [
+        "https://qist.wyfc.qzz.io/XYQ.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json"
+      ]
+    },
+    {
+      "id": "q_9918",
+      "name": "QSTV-9918",
+      "urls": [
+        "https://qist.wyfc.qzz.io/9918.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/9918.json"
+      ]
+    },
+    {
+      "id": "q_99188",
+      "name": "QSTV-99188",
+      "urls": [
+        "https://qist.wyfc.qzz.io/99188.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/99188.json"
+      ]
+    },
+    {
+      "id": "tvbl",
+      "name": "tvbox-live",
+      "urls": [
+        "https://raw.githubusercontent.com/115937252/tvbox-live/main/tvbox-live.json"
+      ]
+    },
+    {
+      "id": "jxs",
+      "name": "JX聚合",
+      "urls": [
+        "https://raw.githubusercontent.com/artistnian-droid/jx/main/JX.json"
+      ]
+    },
+    {
+      "id": "cl_box",
+      "name": "CLUN-自用",
+      "urls": [
+        "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json"
+      ]
+    },
+    {
+      "id": "cl_aa",
+      "name": "CLUN-张佬",
+      "urls": [
+        "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json"
+      ]
+    },
+    {
+      "id": "cl_fun",
+      "name": "CLUN-fun",
+      "urls": [
+        "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json"
+      ]
+    },
+    {
+      "id": "cl_jsm",
+      "name": "CLUN-PG",
+      "urls": [
+        "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json"
+      ]
+    },
+    {
+      "id": "cl_wv",
+      "name": "CLUN-wv",
+      "urls": [
+        "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json"
+      ]
+    },
+    {
+      "id": "cit_api",
+      "name": "citfhw-api",
+      "urls": [
+        "https://raw.githubusercontent.com/citfhw/tvbox/main/api.json"
+      ]
+    },
+    {
+      "id": "cit_csm",
+      "name": "citfhw-csm",
+      "urls": [
+        "https://raw.githubusercontent.com/citfhw/tvbox/main/csm.json"
+      ]
+    },
+    {
+      "id": "xgtv",
+      "name": "星港FreeTV",
+      "urls": [
+        "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/xinggang-tvbox.json"
+      ]
+    },
+    {
+      "id": "hg_org",
+      "name": "TVBox.org官方",
+      "urls": [
+        "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/tvboxorg.json"
+      ]
+    },
+    {
+      "id": "hg_gao",
+      "name": "高天流云JS",
+      "urls": [
+        "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/gao_js.json"
+      ]
+    },
+    {
+      "id": "hg_xyq",
+      "name": "香雅情",
+      "urls": [
+        "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/xyq/XYQTVBox.json"
+      ]
+    },
+    {
+      "id": "hg_c88",
+      "name": "C88",
+      "urls": [
+        "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/c88_box.json"
+      ]
+    },
+    {
+      "id": "aowu",
+      "name": "嗷呜",
+      "urls": [
+        "https://9763.kstore.vip/aowu.json"
+      ]
+    },
+    {
+      "id": "easy",
+      "name": "Easy",
+      "urls": [
+        "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
+      ]
+    },
+    {
+      "id": "xiaohe",
+      "name": "小何",
+      "urls": [
+        "https://jihulab.com/z-blog/xh2/-/raw/main/t.json"
+      ]
+    },
+    {
+      "id": "qt_xiaosa",
+      "name": "QIST潇洒",
+      "urls": [
+        "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json"
+      ]
+    },
+    {
+      "id": "dongli",
+      "name": "东篱",
+      "urls": [
+        "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "无名",
+      "urls": [
+        "https://6800.kstore.vip/fish.json"
+      ]
+    },
+    {
+      "id": "noimank",
+      "name": "noimank",
+      "urls": [
+        "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"
+      ]
+    },
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "urls": [
+        "https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json"
+      ]
+    },
+    {
+      "id": "dxawi",
+      "name": "dxawi",
+      "urls": [
+        "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json"
+      ]
+    },
+    {
+      "id": "harvest",
+      "name": "tvbox-harvest",
+      "urls": [
+        "https://raw.githubusercontent.com/evenbsies/tvbox-harvest/main/data/tvbox/index.json"
+      ]
+    },
+    {
+      "id": "cns",
+      "name": "菜妮丝",
+      "urls": [
+        "https://tv.xn--yhqu5zs87a.top"
+      ]
+    },
+    {
+      "id": "dongman",
+      "name": "动漫城",
+      "urls": [
+        "https://www.yingm.cc/dm/dm.json"
+      ]
+    },
+    {
+      "id": "cici",
+      "name": "刺刺音乐",
+      "urls": [
+        "https://d.kstore.dev/download/4684/hgrc.json"
+      ]
+    },
+    {
+      "id": "hyx",
+      "name": "环宇轩",
+      "urls": [
+        "https://raw.githubusercontent.com/xnftv/xnf/main/hyxuan.json"
+      ]
+    },
+    {
+      "id": "tw",
+      "name": "天微",
+      "urls": [
+        "https://play.iptv365.org/%E5%A4%A9%E5%BE%AE/api.json"
+      ]
+    },
+    {
+      "id": "zq",
+      "name": "采集",
+      "urls": [
+        "http://zhangqun1818.serv00.net/zq/api.json"
+      ]
+    },
+    {
+      "id": "xiaye",
+      "name": "夏天微风",
+      "urls": [
+        "https://11405.kstore.space/xiaye/qk4k.json"
+      ]
+    },
+    {
+      "id": "t1323",
+      "name": "the1323实测源",
+      "urls": [
+        "https://the1323.github.io/tvbox/tv.json",
+        "https://raw.githubusercontent.com/the1323/tvbox/main/tv.json"
+      ]
+    },
+    {
+      "id": "zbtv",
+      "name": "ZBTV直播",
+      "urls": [
+        "https://raw.githubusercontent.com/LIUJEI/ZBTV/main/api/live.json"
+      ]
+    },
+    {
+      "id": "dsl_live",
+      "name": "自建直播源",
+      "urls": [
+        "https://raw.githubusercontent.com/dslichen/tvbox-live/main/output/api.json"
+      ]
     }
   ]
 }
