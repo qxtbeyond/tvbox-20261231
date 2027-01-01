@@ -121,7 +121,7 @@
   {
    "name": "📺央视+卫视+4K优选",
    "playerType": 1,
-   "url": "https://cdn.jsdelivr.net/gh/115937252/tvbox-live@7fa11414d2cdac5cff18e72efd43eb519c9c5497/final-live.m3u",
+   "url": "https://cdn.jsdelivr.net/gh/115937252/tvbox-live@c07b622dc418557d858e54a7fca668c3ec7fd88f/final-live.m3u",
    "type": 0,
    "epg": "http://epg.51zmt.top:8000/e.xml",
    "ua": "okhttp/3.8.1",
