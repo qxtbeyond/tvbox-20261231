@@ -14,11 +14,13 @@ from __future__ import annotations
 
 import json
 import re
+import socket
 import ssl
 import sys
 import time
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
@@ -32,6 +34,10 @@ README = ROOT / "README.md"
 UA = "okhttp/3.15"
 TIMEOUT = 20
 RETRIES = 2
+# 站点探活：只剔除确定性死亡（404/403/域名失效），超时等模糊失败一律保留
+PROBE_TIMEOUT = 8
+PROBE_WORKERS = 16
+DEAD_HTTP_CODES = {401, 403, 404, 410}
 TZ = timezone(timedelta(hours=8))  # 北京时间
 # 线上仓库 raw 地址：kind=live 的直播列表源清洗后会另存到 output/lives/<id>.txt，
 # 订阅里的直播地址就指向这里。
@@ -192,10 +198,63 @@ def is_valid_live(name: str, url: str) -> bool:
         return low in ("yqk",)
     if low.startswith(("file:", "content:")) or "127.0.0.1" in low or "localhost" in low:
         return False
-    text = f"{name} {low}"
-    if "adult" in text or "livex" in text or "🔞" in name or name.strip().upper() == "AV":
+    text = f"{name} {low}".lower()
+    bad_words = (
+        "adult", "livex", "🔞", "色播", "传媒", "hsck", "麻豆",
+        "18+", "live18", "pron", "jable", "丝袜", "伦理", "福利",
+    )
+    if any(w in text for w in bad_words) or name.strip().upper() == "AV":
         return False
     return True
+
+
+def probe_site(site: dict) -> bool:
+    """单站点探活。返回 False 表示确定失效（应剔除），True 表示活着或无法判断。"""
+    api = site.get("api")
+    if not isinstance(api, str) or not api.strip():
+        return True
+    api = api.strip()
+    # csp_/drpy 等插件类站点没有 HTTP 接口，跳过探测
+    if not api.lower().startswith(("http://", "https://")):
+        return True
+    stype = site.get("type", 0)
+    if isinstance(stype, int) and stype not in (0, 1):
+        return True
+    ctx = ssl.create_default_context()
+
+    def once() -> bool:
+        req = urllib.request.Request(api, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=PROBE_TIMEOUT, context=ctx) as resp:
+            resp.read(4096)
+            return True
+
+    for attempt in range(2):  # 判死需两次确认，防止服务器状态抖动误杀
+        try:
+            return once()
+        except urllib.error.HTTPError as e:
+            dead = e.code in DEAD_HTTP_CODES  # 5xx 等视为临时故障，保留
+        except urllib.error.URLError as e:
+            reason = getattr(e, "reason", None)
+            # 域名解析失败 / 端口拒绝连接 → 确定失效；超时等模糊失败 → 保留
+            dead = isinstance(reason, (socket.gaierror, ConnectionRefusedError))
+        except Exception:
+            return True
+        if not dead:
+            return True
+        if attempt == 0:
+            time.sleep(1)
+    return False
+
+
+def probe_sites(sites: list[dict]) -> tuple[list, list]:
+    """并发探活，返回 (存活站点列表, 失效站点列表)。"""
+    alive: list[dict] = []
+    dead: list[dict] = []
+    with ThreadPoolExecutor(PROBE_WORKERS) as ex:
+        results = list(ex.map(probe_site, sites))
+    for site, ok in zip(sites, results):
+        (alive if ok else dead).append(site)
+    return alive, dead
 
 
 def aggregate(items: list[dict]) -> dict:
@@ -399,15 +458,35 @@ def main() -> int:
                 info.update(error=info["error"] + "；且没有旧缓存")
         status_sources.append(info)
 
-    agg_meta = {"sites": 0, "parses": 0, "lives": 0}
+    agg_meta = {"sites": 0, "parses": 0, "lives": 0, "probe_removed": 0}
     if agg_items:
         try:
             merged = aggregate(agg_items)
+            dead: list = []
+            # 探活：剔除确定性失效的站点（404/403/域名失效），模糊失败保留
+            try:
+                alive, dead = probe_sites(merged["sites"])
+                if dead:
+                    merged["sites"] = alive
+                    print(f"[probe] 剔除失效站点 {len(dead)} 个，保留 {len(alive)} 个")
+                agg_meta["probe_removed"] = len(dead)
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] 站点探活跳过: {e}")
             (OUT_DIR / "tvbox.json").write_text(
                 json.dumps(merged, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
             )
-            agg_meta = {"sites": len(merged["sites"]), "parses": len(merged.get("parses") or []),
-                        "lives": len(merged.get("lives") or [])}
+            agg_meta["sites"] = len(merged["sites"])
+            agg_meta["parses"] = len(merged.get("parses") or [])
+            agg_meta["lives"] = len(merged.get("lives") or [])
+            if dead:
+                (OUT_DIR / "removed_sites.json").write_text(
+                    json.dumps(
+                        [{"key": s.get("key"), "name": s.get("name"), "api": s.get("api")}
+                         for s in dead],
+                        ensure_ascii=False, indent=1,
+                    ) + "\n",
+                    encoding="utf-8",
+                )
         except Exception as e:  # noqa: BLE001
             print(f"[warn] 聚合失败: {e}")
 
