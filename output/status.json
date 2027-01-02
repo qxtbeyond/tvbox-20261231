@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02 01:39:17",
+ "updated_at": "2027-01-02 10:09:19",
  "sources": [
   {
    "id": "fty",
@@ -10,7 +10,7 @@
    "lives": 5,
    "url": "https://qist.wyfc.qzz.io/fty.json",
    "error": "",
-   "time": "2027-01-02 01:38:07",
+   "time": "2027-01-02 10:08:51",
    "kind": "single"
   },
   {
@@ -22,7 +22,7 @@
    "lives": 2,
    "url": "https://9280.kstore.vip/newwex.json",
    "error": "",
-   "time": "2027-01-02 01:38:08",
+   "time": "2027-01-02 10:08:51",
    "kind": "single"
   },
   {
@@ -34,7 +34,7 @@
    "lives": 3,
    "url": "https://raw.liucn.cc/box/m.json",
    "error": "",
-   "time": "2027-01-02 01:38:08",
+   "time": "2027-01-02 10:08:51",
    "kind": "single"
   },
   {
@@ -46,7 +46,7 @@
    "lives": 10,
    "url": "https://szyyds.cn/tv/x.json",
    "error": "",
-   "time": "2027-01-02 01:38:09",
+   "time": "2027-01-02 10:08:52",
    "kind": "single"
   },
   {
@@ -58,7 +58,7 @@
    "lives": 1,
    "url": "http://xhztv.top/xhz",
    "error": "",
-   "time": "2027-01-02 01:38:09",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -70,7 +70,7 @@
    "lives": 2,
    "url": "http://xhztv.top/4k.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -82,7 +82,7 @@
    "lives": 1,
    "url": "https://qist.wyfc.qzz.io/dianshi.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -94,7 +94,7 @@
    "lives": 5,
    "url": "https://qist.wyfc.qzz.io/jsm.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -106,7 +106,7 @@
    "lives": 2,
    "url": "https://qist.wyfc.qzz.io/js.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -118,7 +118,7 @@
    "lives": 16,
    "url": "https://qist.wyfc.qzz.io/0821.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -130,7 +130,7 @@
    "lives": 5,
    "url": "https://qist.wyfc.qzz.io/0825.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -142,7 +142,7 @@
    "lives": 4,
    "url": "https://qist.wyfc.qzz.io/0826.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -154,7 +154,7 @@
    "lives": 0,
    "url": "https://qist.wyfc.qzz.io/0827.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -166,7 +166,7 @@
    "lives": 1,
    "url": "https://qist.wyfc.qzz.io/367.json",
    "error": "",
-   "time": "2027-01-02 01:38:10",
+   "time": "2027-01-02 10:08:56",
    "kind": "single"
   },
   {
@@ -178,7 +178,7 @@
    "lives": 2,
    "url": "https://qist.wyfc.qzz.io/XYQ.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -190,7 +190,7 @@
    "lives": 4,
    "url": "https://qist.wyfc.qzz.io/9918.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -202,7 +202,7 @@
    "lives": 4,
    "url": "https://qist.wyfc.qzz.io/99188.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -214,7 +214,7 @@
    "lives": 1,
    "url": "https://raw.githubusercontent.com/115937252/tvbox-live/main/tvbox-live.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -226,7 +226,7 @@
    "lives": 0,
    "url": "https://raw.githubusercontent.com/artistnian-droid/jx/main/JX.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -238,7 +238,7 @@
    "lives": 17,
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -250,7 +250,7 @@
    "lives": 5,
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:57",
    "kind": "single"
   },
   {
@@ -262,7 +262,7 @@
    "lives": 40,
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json",
    "error": "",
-   "time": "2027-01-02 01:38:11",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -274,7 +274,7 @@
    "lives": 36,
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/jsm.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -286,7 +286,7 @@
    "lives": 0,
    "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -298,7 +298,7 @@
    "lives": 1,
    "url": "https://raw.githubusercontent.com/citfhw/tvbox/main/api.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -310,7 +310,7 @@
    "lives": 0,
    "url": "https://raw.githubusercontent.com/citfhw/tvbox/main/csm.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -322,7 +322,7 @@
    "lives": 3,
    "url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/xinggang-tvbox.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:58",
    "kind": "single"
   },
   {
@@ -334,7 +334,7 @@
    "lives": 23,
    "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/tvboxorg.json",
    "error": "",
-   "time": "2027-01-02 01:38:12",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -346,7 +346,7 @@
    "lives": 2,
    "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/gao_js.json",
    "error": "",
-   "time": "2027-01-02 01:38:13",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -358,7 +358,7 @@
    "lives": 3,
    "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/xyq/XYQTVBox.json",
    "error": "",
-   "time": "2027-01-02 01:38:13",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -370,7 +370,7 @@
    "lives": 17,
    "url": "https://raw.githubusercontent.com/hengge345666/tvbox-subs/main/mirror/c88_box.json",
    "error": "",
-   "time": "2027-01-02 01:38:13",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -382,7 +382,7 @@
    "lives": 7,
    "url": "https://9763.kstore.vip/aowu.json",
    "error": "",
-   "time": "2027-01-02 01:38:14",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -394,7 +394,7 @@
    "lives": 3,
    "url": "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg",
    "error": "",
-   "time": "2027-01-02 01:38:14",
+   "time": "2027-01-02 10:08:59",
    "kind": "single"
   },
   {
@@ -406,7 +406,7 @@
    "lives": 1,
    "url": "https://jihulab.com/z-blog/xh2/-/raw/main/t.json",
    "error": "",
-   "time": "2027-01-02 01:38:15",
+   "time": "2027-01-02 10:09:00",
    "kind": "single"
   },
   {
@@ -418,7 +418,7 @@
    "lives": 1,
    "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
    "error": "",
-   "time": "2027-01-02 01:38:15",
+   "time": "2027-01-02 10:09:00",
    "kind": "single"
   },
   {
@@ -430,7 +430,7 @@
    "lives": 12,
    "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
    "error": "",
-   "time": "2027-01-02 01:38:15",
+   "time": "2027-01-02 10:09:00",
    "kind": "single"
   },
   {
@@ -442,7 +442,7 @@
    "lives": 1,
    "url": "https://6800.kstore.vip/fish.json",
    "error": "",
-   "time": "2027-01-02 01:38:16",
+   "time": "2027-01-02 10:09:01",
    "kind": "single"
   },
   {
@@ -454,7 +454,7 @@
    "lives": 1,
    "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
    "error": "",
-   "time": "2027-01-02 01:38:17",
+   "time": "2027-01-02 10:09:01",
    "kind": "single"
   },
   {
@@ -466,7 +466,7 @@
    "lives": 1,
    "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/feimao.json",
    "error": "",
-   "time": "2027-01-02 01:38:17",
+   "time": "2027-01-02 10:09:01",
    "kind": "single"
   },
   {
@@ -478,7 +478,7 @@
    "lives": 4,
    "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/dxawi.json",
    "error": "",
-   "time": "2027-01-02 01:38:17",
+   "time": "2027-01-02 10:09:01",
    "kind": "single"
   },
   {
@@ -490,7 +490,7 @@
    "lives": 0,
    "url": "https://raw.githubusercontent.com/evenbsies/tvbox-harvest/main/data/tvbox/index.json",
    "error": "",
-   "time": "2027-01-02 01:38:17",
+   "time": "2027-01-02 10:09:01",
    "kind": "single"
   },
   {
@@ -502,7 +502,7 @@
    "lives": 0,
    "url": "https://tv.xn--yhqu5zs87a.top",
    "error": "",
-   "time": "2027-01-02 01:38:17",
+   "time": "2027-01-02 10:09:02",
    "kind": "single"
   },
   {
@@ -514,7 +514,7 @@
    "lives": 0,
    "url": "https://www.yingm.cc/dm/dm.json",
    "error": "",
-   "time": "2027-01-02 01:38:19",
+   "time": "2027-01-02 10:09:02",
    "kind": "single"
   },
   {
@@ -526,7 +526,7 @@
    "lives": 1,
    "url": "https://d.kstore.dev/download/4684/hgrc.json",
    "error": "",
-   "time": "2027-01-02 01:38:20",
+   "time": "2027-01-02 10:09:03",
    "kind": "single"
   },
   {
@@ -538,7 +538,7 @@
    "lives": 1,
    "url": "https://raw.githubusercontent.com/xnftv/xnf/main/hyxuan.json",
    "error": "",
-   "time": "2027-01-02 01:38:20",
+   "time": "2027-01-02 10:09:03",
    "kind": "single"
   },
   {
@@ -550,19 +550,19 @@
    "lives": 2,
    "url": "https://play.iptv365.org/%E5%A4%A9%E5%BE%AE/api.json",
    "error": "",
-   "time": "2027-01-02 01:38:20",
+   "time": "2027-01-02 10:09:03",
    "kind": "single"
   },
   {
    "id": "zq",
    "name": "采集",
-   "status": "cached",
+   "status": "ok",
    "sites": 19,
    "parses": 5,
    "lives": 3,
    "url": "http://zhangqun1818.serv00.net/zq/api.json",
-   "error": "URLError: <urlopen error timed out>",
-   "time": "2027-01-01 10:00:30（沿用）",
+   "error": "",
+   "time": "2027-01-02 10:09:04",
    "kind": "single"
   },
   {
@@ -574,19 +574,19 @@
    "lives": 1,
    "url": "https://11405.kstore.space/xiaye/qk4k.json",
    "error": "",
-   "time": "2027-01-02 01:39:02",
+   "time": "2027-01-02 10:09:04",
    "kind": "single"
   },
   {
    "id": "t1323",
    "name": "the1323实测源",
    "status": "ok",
-   "sites": 13,
+   "sites": 14,
    "parses": 0,
    "lives": 0,
    "url": "https://the1323.github.io/tvbox/tv.json",
    "error": "",
-   "time": "2027-01-02 01:39:02",
+   "time": "2027-01-02 10:09:05",
    "kind": "single"
   },
   {
@@ -598,7 +598,7 @@
    "lives": 2,
    "url": "https://raw.githubusercontent.com/LIUJEI/ZBTV/main/api/live.json",
    "error": "",
-   "time": "2027-01-02 01:39:03",
+   "time": "2027-01-02 10:09:05",
    "kind": "live"
   },
   {
@@ -610,12 +610,12 @@
    "lives": 4,
    "url": "https://raw.githubusercontent.com/dslichen/tvbox-live/main/output/api.json",
    "error": "",
-   "time": "2027-01-02 01:39:03",
+   "time": "2027-01-02 10:09:05",
    "kind": "live"
   }
  ],
  "aggregate": {
-  "sites": 2102,
+  "sites": 2103,
   "parses": 250,
   "lives": 137,
   "probe_removed": 21
